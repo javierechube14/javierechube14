@@ -1,54 +1,43 @@
-### Hi, I'm Javier Echube Bestue 👋
+# Javier Echube Bestue
 
-**Sociology Undergraduate | Aspiring Social Data Scientist | Mixed-Methods & Cultural Insights Researcher**
+**Sociology undergraduate | Aspiring social data scientist | Mixed-methods and cultural insights researcher**
 
-I am a Sociology student at the **Universitat de València** (with an international exchange semester at **Eberhard Karls Universität Tübingen**), bridging classical sociological theory with computational methods. My work focuses on decoding social stratification, labor market dynamics, digital culture, and consumption patterns using reproducible research workflows.
+I am a Sociology student at the **Universitat de València**, with an international exchange semester at **Eberhard Karls Universität Tübingen**. My work connects classical sociological theory with computational methods to study social stratification, labour-market dynamics, digital culture and consumption, using reproducible research workflows.
 
-I am currently building a mixed-methods research portfolio as I prepare to pursue a Master's degree in **Social Data Science** in Denmark (2028), aiming to specialize in **Cultural Insights** and computational social research.
+I am building a mixed-methods research portfolio as I prepare to apply for a master's degree in **Social Data Science** in Denmark (2028), with a focus on cultural insights and computational social research.
 
----
+## Research focus
 
-### 🔬 Research Focus & Methodological Approach
+- **Quantitative microdata analysis:** socioeconomic stratification, youth labour transitions, digital inequality and political attitudes with large-scale official survey data (INE EPA, INE TIC-H, CIS).
+- **Digital culture and computational sociology:** online communities, algorithmic mediation and digital discourse.
+- **Qualitative and semiotic inquiry:** discourse analysis, visual and advertising semiotics, and sociological essays on technology and everyday life.
+- **Survey methodology and data quality:** questionnaire design, response-quality auditing and transparent documentation of cleaning decisions.
 
-* **Quantitative Microdata Analysis:** Modeling socioeconomic stratification, youth labor transitions, digital inequality, and political attitudes using large-scale official survey datasets (INE EPA, INE TIC-H, CIS).
-* **Digital Culture & Computational Sociology:** Investigating online communities, algorithmic mediation, and digital discourse across social platforms.
-* **Qualitative & Semiotic Inquiry:** Conducting discourse analysis, visual/advertising semiotics, and sociological essays on technology, materiality, and everyday life.
+## Featured projects
 
----
+| Project | Methods and data | What it shows |
+| --- | --- | --- |
+| [Youth labour-market transitions](https://javierechube14.github.io/epa-transicion-laboral/) ([code](https://github.com/javierechube14/epa-transicion-laboral)) | R and Quarto; INE EPA microdata, 23 quarters, analytical dataset of over 226,000 observations | Education, sex and territory in young adults' employment in Spain; the adjusted gender employment gap narrows sharply with higher education |
+| [Digital inequality and e-commerce](https://javierechube14.github.io/ine-tich-2026-ecommerce/) ([code](https://github.com/javierechube14/ine-tich-2026-ecommerce)) | R (`tidyverse`, `ggplot2`) and Quarto; INE TIC-H microdata | Educational stratification in online purchasing, privacy practices and generative-AI adoption |
+| [Housing-policy cleavages in Spain](https://javierechube14.github.io/cis-3582-housing-analysis/) ([code](https://github.com/javierechube14/cis-3582-housing-analysis)) | R and Quarto; CIS Study No. 3582, survey-weighted logistic regression | Ideological and material cleavages, rather than a simple generational divide, structure housing attitudes |
+| [Digital sociology of the manosphere on YouTube](https://github.com/javierechube14/youtube-manosphere-digital-sociology) | Python; YouTube Data API v3 | Online masculinity, contemporary Stoicism, engagement, emotional polarity and monetisation links |
+| [Love, consumption and digitalisation in Spain](https://github.com/javierechube14/social-data-analysis-cis3508) | Python (`pandas`) and Jupyter; CIS Study No. 3508 | Romantic beliefs, consumption-related relationship rituals and attitudes towards dating apps |
+| [Cultural Frame Decoder](https://muse.ai/s/cultural-frame-decoder-gxv6xgyemxloxzw/LjdV42BNEmbOew1JfkZWdfRcTHeredykqyveLbo6tLI) | Interactive web tool; closed codebook, human-in-the-loop review | Classification of social-media comments into five cultural frames, with performativity, confidence, evidence IDs and explicit validity limits |
+| [El Círculo de Silicio](https://javierechube14.github.io/circulo-de-silicio/) ([code](https://github.com/javierechube14/circulo-de-silicio)) | Qualitative essay; Quarto book | A sociological exploration connecting biological systems, physical infrastructure, AI and quantum computing |
 
-### 📌 Featured Portfolio Projects
+## Technical stack
 
-| Project | Methodology & Data | Focus & Key Output |
-| :--- | :--- | :--- |
-| [**Youth Labor Market Transitions**](https://javierechube14.github.io/epa-transicion-laboral/) | Quantitative • Python & Quarto • INE EPA Microdata ($N > 226,000$) | Longitudinal analysis of youth employment trajectories and gender gaps across 23 quarters in Spain. |
-| [**Digital Inequality & E-Commerce**](https://javierechube14.github.io/ine-tich-2026-ecommerce/) | Quantitative • R (`tidyverse`, `ggplot2`) & Quarto • INE TIC-H 2026 | Empirical study on educational stratification, online privacy practices, and generative AI adoption. |
-| [**Housing Policy Cleavages in Spain**](https://javierechube14.github.io/cis-3582-housing-analysis/) | Quantitative • R & Quarto • CIS Study No. 3582 | Testing ideological versus generational divides in Spanish housing attitudes and policy preferences. |
-| [**El Círculo de Silicio**](https://github.com/javierechube14/circulo-de-silicio) | Qualitative Essay • Quarto Book | A sociological exploration connecting biological systems, physical infrastructure, and quantum computing. |
+- **Programming and data analysis:** R (`tidyverse`, `ggplot2`, `survey`), Python (`pandas`, Jupyter/Google Colab, PRAW), basic SQL
+- **Reproducible publishing:** Quarto, R Markdown, Git and GitHub Pages
+- **Statistical and qualitative software:** SPSS, Jamovi, ATLAS.ti, Zotero
 
----
+## Languages
 
-### 🛠️ Technical Stack & Research Tools
+- **Spanish and Valencian/Catalan:** native
+- **English:** working proficiency, preparing for IELTS Academic C1
+- **German:** basic (A1.1, completed in Tübingen)
 
-* **Programming & Data Analysis:** `R` (`tidyverse`, `ggplot2`, `survey`), `Python` (Google Colab, `pandas`, `PRAW`), `SQL`
-* **Reproducible Publishing:** `Quarto`, `R Markdown`, `Git` / `GitHub Pages`
-* **Statistical & Qualitative Software:** `SPSS`, `Jamovi`, `ATLAS.ti`, `Zotero`
+## Contact
 
----
-
-### 🌍 Languages & Background
-
-* **Spanish & Valencian/Catalan:** Native
-* **English:** Working proficiency (preparing for IELTS Academic C1)
-* **German:** Basic (A1.1 — completed in Tübingen)
-
----
-
-### 📫 Connect & Collaborate
-
-* **LinkedIn:** [Javier Echube Bestue](https://www.linkedin.com/in/javier-echube-bestue/)
-* **Academic Email:** `jaebes@alumni.uv.es`
-* **GitHub:** [@javierechube14](https://github.com/javierechube14)
-<!--
-**javierechube14/javierechube14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-
+- **LinkedIn:** [Javier Echube Bestue](https://www.linkedin.com/in/javier-echube-bestue-0b38902b9)
+- **Academic email:** jaebes@alumni.uv.es
